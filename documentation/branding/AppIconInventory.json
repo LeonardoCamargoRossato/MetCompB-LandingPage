@@ -1,0 +1,43 @@
+{
+  "asset_id": "app-icon",
+  "app": "MetCompB",
+  "purpose": "Browser favicon and mobile home-screen shortcut",
+  "source": "design/branding/app-icon/Original.png",
+  "origin": "Original generated artwork commissioned by repository owner",
+  "approval": "Implementation and publication requested by owner; visual acceptance pending",
+  "access": "public",
+  "consumers": [
+    "index.html",
+    "public/App.webmanifest"
+  ],
+  "derivatives": [
+    {
+      "path": "public/assets/branding/app-icon/Icon32V1.png",
+      "sha256": "25dbf3895cc5b13e94911c49dd0e254021ade657ac5c069e4d40d9b015790797"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon48V1.png",
+      "sha256": "96cc68897b9199fb894eb3f8917b000e1d384265c1e0133ef4d04a07779372d2"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon180V1.png",
+      "sha256": "510589ce0da080b6579ff667cd6f7650ee3036ee6eb5f4708f97f5ad276c24a5"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon192V1.png",
+      "sha256": "49ccea7aa3fbea3cdedab1cf83c1ff53a93aaac8ab4b45d626c79d7a9eb2d0ff"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon512V1.png",
+      "sha256": "d047d6306c7bb9cea920b2ed5fc84ab0f8bcbfd675538b9cba50ca4cda8f4e84"
+    },
+    {
+      "path": "public/assets/branding/app-icon/IconMaskable512V1.png",
+      "sha256": "fbc729eeecfb5e10c000d81889423114baaeebb5794f912a49c71c102cde2463"
+    },
+    {
+      "path": "public/assets/branding/app-icon/FaviconV1.ico",
+      "sha256": "af7f38e1208ce472f78ebec9f8a333df66ec6a12bafd7d0b7c8cd78bdbe0aa7d"
+    }
+  ]
+}
